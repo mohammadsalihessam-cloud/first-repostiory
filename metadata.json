@@ -1,0 +1,6 @@
+{
+  "name": "Commonplace",
+  "description": "Everyday private utility desk for quick math, unit and timezone conversions, bill splitting, focus timers with ambient sound, local image compression, QR codes, and text tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
